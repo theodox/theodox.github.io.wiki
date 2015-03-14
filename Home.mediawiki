@@ -1,0 +1,6 @@
+Welcome to the theodox.github.io wiki!
+======================================
+
+This is an example of a wiki page added from the web.
+
+[index](index.md)
